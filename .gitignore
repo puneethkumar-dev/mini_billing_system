@@ -1,0 +1,11 @@
+# Secret environment variables file (passwords untayi kabatti ignore chesthunnam)
+.env
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyc
+
+# Virtual environment folders
+.venv/
+venv/
